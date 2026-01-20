@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>create</title>
+  </head>
+  <body>
+    <a href="./index.html">Home</a>
+    <a href="./public/information.html">Information</a>
+    <a href="./public/contact.html">Contact</a>
+    <a href="./create.html">Create</a>
+    <div class="form-container">
+      <h2>Thông Tin Cá Nhân</h2>
+      <form action="/submit-form" method="POST">
+        <!-- Họ Tên -->
+        <div class="form-group">
+          <label for="name">Họ và Tên:</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <!-- Ngày Sinh -->
+        <div class="form-group">
+          <label for="dob">Ngày Sinh:</label>
+          <input type="date" id="dob" name="dob" required />
+        </div>
+
+        <!-- Giới Tính -->
+        <div class="form-group">
+          <label>Giới Tính:</label>
+          <input type="radio" id="male" name="gender" value="nam" required />
+          <label for="male">Nam</label>
+          <input type="radio" id="female" name="gender" value="nu" />
+          <label for="female">Nữ</label>
+        </div>
+
+        <!-- Sở Thích (Checkbox) -->
+        <div class="form-group">
+          <label>Sở Thích:</label>
+          <input type="checkbox" id="hobby1" name="hobby" value="doc_sach" />
+          <label for="hobby1">Đọc sách</label>
+          <input type="checkbox" id="hobby2" name="hobby" value="the_thao" />
+          <label for="hobby2">Thể thao</label>
+          <input type="checkbox" id="hobby3" name="hobby" value="nghe_nhac" />
+          <label for="hobby3">Nghe nhạc</label>
+        </div>
+
+        <!-- Địa Chỉ -->
+        <div class="form-group">
+          <label for="address">Địa Chỉ:</label>
+          <textarea id="address" name="address" rows="4" required></textarea>
+        </div>
+
+        <!-- Nút Gửi -->
+        <button type="submit">Gửi Thông Tin</button>
+      </form>
+    </div>
+  </body>
+</html>
